@@ -47,7 +47,7 @@ Want to agree on the approach first? In **Plan** mode it looks around, writes a 
 3. **Sign in.** Maze AI opens your browser to do it.
 4. **Open a project folder** and type what you want done.
 
-You need Windows 11 (64-bit), an internet connection and a Maze AI account. You can start on the free plan, and the [website](https://mazeai.10plusmedia.com) shows the others.
+You need Windows 11 (64-bit), an internet connection and a Maze AI account. The download is about 120 MB. You can start on the free plan, and the [website](https://mazeai.10plusmedia.com) shows the others.
 
 ## Updates
 
